@@ -37,5 +37,3 @@ python3 benchmark.py
 ```
 *Note: You may need to update the path to the opponent engine in `benchmark.py`.*
 
-## Performance
-Orca is optimized for depth and includes several pruning and reduction techniques to search efficiently even in a high-level language like Python.
